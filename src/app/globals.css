@@ -1,0 +1,119 @@
+@import "tailwindcss";
+
+:root {
+  --valky-black: #050608;
+  --valky-gunmetal: #0b1118;
+  --valky-panel: #121b26;
+  --valky-white: #ffffff;
+  --valky-silver: #f4f2ee;
+  --valky-muted: #9bb0cd; /* Brighter slate/muted color for higher contrast */
+  --valky-red: #ff4655;
+  --valky-red-dim: #cf3240;
+  --valky-border: rgba(255, 255, 255, 0.08);
+  --valky-glow: rgba(255, 70, 85, 0.25);
+  --valky-glow-strong: rgba(255, 70, 85, 0.5);
+}
+
+@theme inline {
+  --color-valky-black: var(--valky-black);
+  --color-valky-gunmetal: var(--valky-gunmetal);
+  --color-valky-panel: var(--valky-panel);
+  --color-valky-white: var(--valky-white);
+  --color-valky-silver: var(--valky-silver);
+  --color-valky-muted: var(--valky-muted);
+  --color-valky-red: var(--valky-red);
+  --color-valky-red-dim: var(--valky-red-dim);
+  --color-valky-border: var(--valky-border);
+  --font-sans: var(--font-rajdhani);
+  --font-mono: var(--font-mono);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--valky-black);
+  color: var(--valky-silver);
+  font-family: var(--font-rajdhani), system-ui, sans-serif;
+  min-height: 100vh;
+  letter-spacing: 0.02em;
+}
+
+::selection {
+  background: var(--valky-red);
+  color: var(--valky-white);
+}
+
+/* Subtle blueprint tactical grid background */
+.valky-grid-bg {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.015) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.015) 1px, transparent 1px),
+    linear-gradient(rgba(255, 70, 85, 0.008) 2px, transparent 2px),
+    linear-gradient(90deg, rgba(255, 70, 85, 0.008) 2px, transparent 2px);
+  background-size: 32px 32px, 32px 32px, 128px 128px, 128px 128px;
+}
+
+.valky-cut {
+  clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 12px 100%, 0 calc(100% - 12px));
+}
+
+/* Premium Buttons with custom clip-path and hover states */
+.valky-btn {
+  @apply relative inline-flex items-center justify-center gap-2 px-6 py-3 font-semibold uppercase tracking-widest text-sm transition-all duration-300;
+  clip-path: polygon(0 0, calc(100% - 8px) 0, 100% 8px, 100% 100%, 8px 100%, 0 calc(100% - 8px));
+}
+
+.valky-btn-primary {
+  @apply relative inline-flex items-center justify-center gap-2 px-6 py-3 font-semibold uppercase tracking-widest text-sm transition-all duration-300 bg-valky-red text-valky-white hover:bg-valky-red-dim hover:shadow-[0_0_24px_var(--valky-glow)] active:scale-98;
+  clip-path: polygon(0 0, calc(100% - 8px) 0, 100% 8px, 100% 100%, 8px 100%, 0 calc(100% - 8px));
+}
+
+.valky-btn-ghost {
+  @apply relative inline-flex items-center justify-center gap-2 px-6 py-3 font-semibold uppercase tracking-widest text-sm transition-all duration-300 border border-[var(--valky-border)] text-valky-white hover:border-valky-red hover:text-valky-red active:scale-98;
+  clip-path: polygon(0 0, calc(100% - 8px) 0, 100% 8px, 100% 100%, 8px 100%, 0 calc(100% - 8px));
+}
+
+/* Premium Cards: Resolves the cut-corner border cutoff issue by using a masked gradient pseudo-element */
+.valky-card {
+  position: relative;
+  background: var(--valky-gunmetal);
+  backdrop-filter: blur(8px);
+  clip-path: polygon(0 0, calc(100% - 16px) 0, 100% 16px, 100% 100%, 16px 100%, 0 calc(100% - 16px));
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.valky-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 1px;
+  background: linear-gradient(135deg, var(--valky-border), rgba(255, 255, 255, 0.03));
+  -webkit-mask: 
+    linear-gradient(#fff 0 0) content-box, 
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+          mask-composite: exclude;
+  clip-path: polygon(0 0, calc(100% - 16px) 0, 100% 16px, 100% 100%, 16px 100%, 0 calc(100% - 16px));
+  pointer-events: none;
+  transition: background 0.3s ease;
+}
+
+.valky-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5), 0 0 24px var(--valky-glow);
+}
+
+.valky-card:hover::before {
+  background: linear-gradient(135deg, var(--valky-red), rgba(255, 70, 85, 0.2));
+}
+
+/* Decorative crosshair corners for cards to look extra tactical */
+.valky-panel-glow {
+  box-shadow: inset 0 0 20px rgba(255, 70, 85, 0.05);
+}

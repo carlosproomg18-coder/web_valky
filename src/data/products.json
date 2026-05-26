@@ -1,0 +1,45 @@
+[
+  {
+    "id": "emulador-valorant",
+    "name": "Emulador",
+    "slug": "emulador",
+    "description": "Emulador para vanguard",
+    "longDescription": "Emula los servicios VGC y VGK\n• Detiene Vanguard por completo\n• Elimina errores VAN 152 / 102\n• Sin delay bans ni mensajes molestos\n• No requiere spoofer de HWID\n• Funciona en PC con HWID baneada\n• Sin reinstalar Windows\n• 100% indetectable\n• Juega incluso con cuenta baneada",
+    "price": 40,
+    "currency": "usd",
+    "plans": [
+      {
+        "id": "3d",
+        "label": "3 Días",
+        "price": 40,
+        "currency": "usd",
+        "days": 3
+      },
+      {
+        "id": "7d",
+        "label": "7 Días",
+        "price": 75,
+        "currency": "usd",
+        "days": 7
+      },
+      {
+        "id": "30d",
+        "label": "1 Mes",
+        "price": 250,
+        "currency": "usd",
+        "days": 30
+      }
+    ],
+    "features": [
+      "Pago en cripto (USDT) sin tarjeta",
+      "ID de pedido único tras confirmar",
+      "Entrega por ticket en Discord",
+      "Actualizaciones incluidas en el periodo"
+    ],
+    "badge": "NUEVO",
+    "image": "/uploads/products/emulador-valorant.png",
+    "status": "online",
+    "systemRequirements": "Windows 10/11 (64-bit)\nEjecutar como administrador\nAntivirus desactivado o excepción para Valky",
+    "changelog": "v1.0 — Lanzamiento inicial del emulador Vanguard"
+  }
+]

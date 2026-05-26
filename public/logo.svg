@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <!-- Left wing: metallic silver/white gradient -->
+  <path d="M25 25 H45 L70 85 L55 105 Z" fill="url(#leftGrad)" />
+  
+  <!-- Right wing: glowing Valky Red gradient -->
+  <path d="M95 25 H75 L50 85 L65 105 Z" fill="url(#rightGrad)" />
+  
+  <!-- Middle accent: sharp white indicator -->
+  <path d="M60 65 L68 45 H78 L60 85 L42 45 H52 Z" fill="#FFFFFF" opacity="0.9" />
+
+  <defs>
+    <!-- Left Gradient: light silver to darker slate-grey -->
+    <linearGradient id="leftGrad" x1="25" y1="25" x2="70" y2="105" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ECE8E1" />
+      <stop offset="100%" stop-color="#8B9BB4" />
+    </linearGradient>
+    
+    <!-- Right Gradient: Valky Red to darker crimson -->
+    <linearGradient id="rightGrad" x1="95" y1="25" x2="50" y2="105" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF4655" />
+      <stop offset="100%" stop-color="#CC3844" />
+    </linearGradient>
+  </defs>
+</svg>
