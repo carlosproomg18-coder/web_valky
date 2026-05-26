@@ -5,29 +5,15 @@
     "slug": "emulador",
     "description": "Emulador para vanguard",
     "longDescription": "Emula los servicios VGC y VGK\n• Detiene Vanguard por completo\n• Elimina errores VAN 152 / 102\n• Sin delay bans ni mensajes molestos\n• No requiere spoofer de HWID\n• Funciona en PC con HWID baneada\n• Sin reinstalar Windows\n• 100% indetectable\n• Juega incluso con cuenta baneada",
-    "price": 40,
+    "price": 1,
     "currency": "usd",
     "plans": [
       {
-        "id": "3d",
-        "label": "3 Días",
-        "price": 40,
+        "id": "test",
+        "label": "Test ($1)",
+        "price": 1,
         "currency": "usd",
-        "days": 3
-      },
-      {
-        "id": "7d",
-        "label": "7 Días",
-        "price": 75,
-        "currency": "usd",
-        "days": 7
-      },
-      {
-        "id": "30d",
-        "label": "1 Mes",
-        "price": 250,
-        "currency": "usd",
-        "days": 30
+        "days": 1
       }
     ],
     "features": [

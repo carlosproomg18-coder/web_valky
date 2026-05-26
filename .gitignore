@@ -42,3 +42,5 @@ src/data/orders.json
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+.vercel
